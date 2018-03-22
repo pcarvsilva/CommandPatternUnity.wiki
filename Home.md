@@ -7,8 +7,9 @@ Insert it into your Unity project's assets folder
 Insert a Command subscriber and insert subscriptions with your custom Commands
 Insert a Command Controller somewhere on a scene's game object
 
+Subscribe the agent via
 ```
-Subscribe the agent via CommandController.instance.SelectAgent(GameObject agent);
+CommandController.instance.SelectAgent(GameObject agent);
 ```
 
 # Custom Commands
